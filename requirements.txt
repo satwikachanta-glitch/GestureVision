@@ -1,0 +1,9 @@
+opencv-python
+mediapipe
+PyAutoGUI
+pycaw
+PyQt6
+comtypes
+numpy
+screen_brightness_control
+qtawesome
