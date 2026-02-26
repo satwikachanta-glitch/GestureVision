@@ -4,8 +4,6 @@ from PyQt6.QtCore import Qt, QPoint, QTimer, pyqtSlot
 from PyQt6.QtGui import QImage, QPixmap, QPainter, QColor, QFont, QPen, QBrush
 import numpy as np
 
-# We'll use simple ASCII/Unicode icons or drawing for simplicity if qtawesome is overkill, 
-# but user mentioned qtawesome. We will use a modern font and simple text/shapes for ultra-premium look.
 
 class GlassOverlay(QWidget):
     def __init__(self):
